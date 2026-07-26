@@ -1,0 +1,6 @@
+{
+  "name": "Koperasi Desa Merah Putih Karangtanjung",
+  "description": "Microsite Resmi Koperasi Desa Merah Putih Karangtanjung, Kecamatan Cililin, Kabupaten Bandung Barat - Wadah Pemberdayaan Ekonomi Masyarakat, Produk UMKM, Hasil Pertanian & Pelayanan Anggota.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
